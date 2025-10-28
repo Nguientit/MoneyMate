@@ -1,0 +1,93 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme (DAY MODE). -->
+    <style name="Theme.MoneyMate" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color (Màu Cam). -->
+        <item name="colorPrimary">@color/primaryOrange</item>
+        <item name="colorPrimaryVariant">@color/primaryOrangeDark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/primaryOrangeLight</item>
+        <item name="colorSecondaryVariant">@color/primaryOrange</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" tools:targetApi="l">@color/backgroundLightGray</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+        <!-- Backgrounds -->
+        <item name="android:colorBackground">@color/backgroundLightGray</item>
+        <item name="colorSurface">@color/cardBackgroundWhite</item>
+        <!-- Text -->
+        <item name="colorOnBackground">@color/textPrimary</item>
+        <item name="colorOnSurface">@color/textPrimary</item>
+
+        <item name="android:datePickerDialogTheme">@style/MyDatePickerDialogTheme</item>
+
+    </style>
+
+    <!-- Style tùy chỉnh cho DatePickerDialog -->
+    <style name="MyDatePickerDialogTheme" parent="ThemeOverlay.MaterialComponents.Dialog.Alert">
+        <item name="colorAccent">@color/primaryOrange</item>
+    </style>
+    <!-- Các style khác (SettingItem, PinDot, NumpadButton) -->
+    <style name="SettingItem" parent="Widget.AppCompat.TextView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:drawableEnd">@android:drawable/ic_media_play</item>
+        <item name="android:drawablePadding">16dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:textColor">@color/textPrimary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:drawableTint">@color/primaryOrange</item>
+    </style>
+    <style name="PinDot">
+        <item name="android:layout_width">16dp</item>
+        <item name="android:layout_height">16dp</item>
+        <item name="android:background">@drawable/pin_dot_selector</item>
+    </style>
+    <style name="NumpadButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_rowWeight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/textPrimary</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <!-- Style cơ bản cho nút máy tính -->
+    <style name="CalculatorButton" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item> <!-- Dùng wrap_content hoặc fixed height -->
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_rowWeight">1</item>
+        <item name="android:layout_gravity">fill</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/textPrimary</item>
+        <item name="android:backgroundTint">@color/backgroundLightGray</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingBottom">16dp</item>
+    </style>
+
+    <!-- Style cho nút chức năng (AC, Del) -->
+    <style name="CalculatorButton.Operation" parent="CalculatorButton">
+        <item name="android:textColor">@color/primaryOrange</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Style cho nút OK -->
+    <style name="CalculatorButton.OK" parent="CalculatorButton.Operation">
+        <item name="android:backgroundTint">@color/primaryOrangeLight</item>
+        <item name="android:layout_gravity">fill_vertical</item> <!-- Để nó giãn theo chiều dọc -->
+        <item name="android:textColor">@color/primaryOrangeDark</item>
+    </style>
+</resources>

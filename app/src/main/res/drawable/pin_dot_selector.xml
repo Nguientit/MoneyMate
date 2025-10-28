@@ -1,0 +1,17 @@
+<!-- File mới -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Trạng thái 'activated' = true (đã nhập) -->
+    <item android:state_activated="true">
+        <shape android:shape="oval">
+            <solid android:color="@color/primaryOrange"/>
+            <size android:width="16dp" android:height="16dp"/>
+        </shape>
+    </item>
+    <!-- Trạng thái mặc định (chưa nhập) -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/backgroundLightGray"/>
+            <size android:width="16dp" android:height="16dp"/>
+        </shape>
+    </item>
+</selector>

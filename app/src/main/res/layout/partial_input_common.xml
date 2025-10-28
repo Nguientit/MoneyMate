@@ -1,0 +1,79 @@
+<!-- File mới: Layout cho Date & Note, dùng chung -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/cardBackgroundWhite"
+    android:elevation="2dp">
+
+    <!-- Hàng chọn Ngày (Date) -->
+    <RelativeLayout
+        android:id="@+id/row_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackground"
+        android:clickable="true"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:text="@string/label_date"
+            android:textColor="@color/textPrimary"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/text_date_value"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:drawableEnd="@android:drawable/ic_menu_today"
+            android:drawablePadding="8dp"
+            android:gravity="center_vertical"
+            android:text="27/10/2025"
+            android:textColor="@color/textPrimary"
+            android:textSize="16sp" />
+    </RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/backgroundLightGray"
+        android:layout_marginStart="16dp" />
+
+    <!-- Hàng nhập Ghi chú (Note) -->
+    <RelativeLayout
+        android:id="@+id/row_note"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackground"
+        android:clickable="true"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:text="@string/label_note"
+            android:textColor="@color/textPrimary"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/text_note_value"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:drawableEnd="@android:drawable/ic_menu_edit"
+            android:drawablePadding="8dp"
+            android:gravity="center_vertical"
+            android:text="@string/hint_note"
+            android:textColor="@color/textSecondary"
+            android:textSize="16sp" />
+    </RelativeLayout>
+</LinearLayout>
+

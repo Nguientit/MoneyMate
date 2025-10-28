@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/backgroundLightGray"
+    tools:context=".ui.other.OtherFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="16dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:text="@string/setting_title"
+                android:textColor="@color/textPrimary"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/text_help"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:text="@string/setting_help"
+                android:textColor="@color/primaryOrange"
+                android:textSize="16sp" />
+        </RelativeLayout>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="16dp"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/setting_basic"
+                    style="@style/SettingItem"
+                    android:drawableStart="@android:drawable/ic_menu_preferences"
+                    android:text="@string/setting_basic" />
+
+                <TextView
+                    android:id="@+id/setting_backup"
+                    style="@style/SettingItem"
+                    android:layout_marginTop="16dp"
+                    android:drawableStart="@android:drawable/ic_menu_save"
+                    android:text="@string/setting_backup" />
+
+                <TextView
+                    android:id="@+id/setting_premium"
+                    style="@style/SettingItem"
+                    android:layout_marginTop="16dp"
+                    android:drawableStart="@android:drawable/btn_star"
+                    android:text="@string/setting_premium" />
+
+                <TextView
+                    android:id="@+id/setting_fixed_cost"
+                    style="@style/SettingItem"
+                    android:layout_marginTop="16dp"
+                    android:drawableStart="@android:drawable/ic_menu_rotate"
+                    android:text="@string/setting_fixed_cost" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="16dp"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/setting_theme_color"
+                    style="@style/SettingItem"
+                    android:drawableStart="@android:drawable/ic_menu_gallery"
+                    android:text="@string/setting_theme_color" />
+
+                <TextView
+                    android:id="@+id/setting_app_icon"
+                    style="@style/SettingItem"
+                    android:layout_marginTop="16dp"
+                    android:drawableStart="@android:drawable/ic_menu_crop"
+                    android:text="@string/setting_app_icon" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="16dp"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/setting_pin_lock"
+                    style="@style/SettingItem"
+                    android:drawableStart="@android:drawable/ic_lock_lock"
+                    android:text="@string/setting_pin_lock" />
+
+                <TextView
+                    android:id="@+id/setting_logout"
+                    style="@style/SettingItem"
+                    android:layout_marginTop="16dp"
+                    android:drawableStart="@android:drawable/ic_lock_power_off"
+                    android:text="@string/setting_logout"
+                    android:textColor="@color/accentRed" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+</ScrollView>

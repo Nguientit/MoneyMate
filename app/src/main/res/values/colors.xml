@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- FinanAI Theme Colors -->
+    <!-- Primary Colors -->
+    <color name="primaryOrange">#E67E22</color> <!-- Cam chính cho nút, icon, highlight -->
+    <color name="primaryOrangeDark">#BF360C</color> <!-- Cam đậm hơn (nếu cần) -->
+    <color name="primaryOrangeLight">#FFCC80</color>
+
+    <!-- Background Colors -->
+    <color name="backgroundLightGray">#F4F4F4</color> <!-- Nền chính của app (xám nhạt) -->
+    <color name="cardBackgroundWhite">#FFFFFF</color> <!-- Nền của CardView, Dialog -->
+
+    <!-- Text Colors -->
+    <color name="textPrimary">#333333</color> <!-- Chữ chính (đen/xám đậm) -->
+    <color name="textSecondary">#888888</color> <!-- Chữ phụ (xám nhạt) -->
+
+    <!-- Accent Colors -->
+    <color name="accentGreen">#4CD964</color> <!-- Màu cho Thu nhập (Income) -->
+    <color name="accentRed">#FF3B30</color> <!-- Màu cho Chi tiêu (Expense) -->
+</resources>
+

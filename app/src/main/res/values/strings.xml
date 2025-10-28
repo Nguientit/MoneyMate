@@ -1,0 +1,92 @@
+<resources>
+    <string name="app_name">Moneymate</string>
+
+    <!-- Bottom Nav Titles -->
+    <string name="title_input">Nhập vào</string>
+    <string name="title_calendar">Lịch</string>
+    <string name="title_report">Báo cáo</string>
+    <string name="title_other">Khác</string>
+
+    <!-- Screen 2: Input Screen -->
+    <string name="tab_expense">Tiền chi</string>
+    <string name="tab_income">Tiền thu</string>
+    <string name="label_date">Ngày</string>
+    <string name="label_note">Ghi chú</string>
+    <string name="hint_note">Nhấn để nhập...</string>
+    <string name="label_amount_expense">Số tiền chi</string>
+    <string name="label_amount_income">Số tiền thu</string>
+    <string name="label_category">Danh mục</string>
+    <string name="hint_amount">0</string>
+    <string name="btn_save_expense">Thêm khoản chi</string>
+    <string name="btn_save_income">Thêm khoản thu</string>
+
+    <!-- AI Input Button (Screen 2) -->
+    <string name="ai_button_title">⚡️ Thêm nhanh bằng trợ lý MoneyMateAI </string>
+    <string name="ai_button_subtitle">ví dụ: \'ăn trưa 50k, xăng 100k\'</string>
+
+    <!-- AI Input Dialog (Screen 2B) -->
+    <string name="dialog_ai_title">Thêm giao dịch qua MoneyMateAI</string>
+    <string name="dialog_ai_hint">Hôm nay bạn đã chi gì?\n(ví dụ: ăn trưa 30k, xăng 50k, lương 2tr...)</string>
+    <string name="dialog_ai_btn_save">LƯU GIAO DỊCH</string>
+
+    <!-- Confirmation Dialog (Screen 2C) -->
+    <string name="dialog_confirm_title">Xác nhận Giao dịch</string>
+    <!-- %d sẽ được thay bằng số lượng (ví dụ: "3") -->
+    <string name="dialog_confirm_message">FinanAI đã phân tích được %d giao dịch. Vui lòng kiểm tra:</string>
+    <string name="dialog_confirm_btn">XÁC NHẬN LƯU</string>
+    <string name="label_edit">Sửa?</string>
+    <string name="label_type">Loại:</string>
+    <string name="label_description">Mô tả:</string>
+    <string name="label_amount">Số tiền:</string>
+
+    <string name="setting_title">Khác</string>
+    <string name="setting_help">Trợ giúp</string>
+    <string name="setting_basic">Cài đặt cơ bản</string>
+    <string name="setting_backup">Sao lưu &amp; đồng bộ</string>
+    <string name="setting_premium">Dịch vụ Premium (Không quảng cáo)</string>
+    <string name="setting_fixed_cost">Chi phí cố định và thu nhập định kì</string>
+    <string name="setting_theme_color">Thay đổi màu chủ đề</string>
+    <string name="setting_app_icon">Thay đổi biểu tượng ứng dụng</string>
+    <string name="setting_report_year">Báo cáo trong năm</string>
+    <string name="setting_report_category_year">Báo cáo danh mục trong năm</string>
+    <string name="setting_report_all">Báo cáo toàn kì</string>
+    <string name="setting_report_category_all">Báo cáo danh mục toàn kì</string>
+    <string name="setting_report_balance">Báo cáo thay đổi số dư</string>
+    <string name="setting_pin_lock">Thiết lập khóa mật mã</string>
+    <string name="setting_logout">Đăng xuất</string>
+
+    <string name="pin_lock_title">Thiết lập khóa mật mã</string>
+    <string name="pin_lock_enter_pin">Nhập mật mã</string>
+    <string name="pin_lock_warning">Nếu quên mật mã thì sẽ không thể khôi phục được. Hãy cẩn thận để không bị quên.</string>
+    <string name="cd_previous_month">Tháng trước</string>
+    <string name="cd_next_month">Tháng sau</string>
+
+    <string name="cd_delete">Xóa</string>
+    <string name="cd_category_icon">Biểu tượng danh mục</string>
+
+    <string name="title_login">Đăng nhập</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Mật khẩu</string>
+    <string name="btn_login">Đăng nhập</string>
+    <string name="text_no_account">Chưa có tài khoản?</string>
+    <string name="btn_go_to_register">Đăng ký ngay</string>
+
+    <!-- Register Screen -->
+    <string name="title_register">Đăng ký</string>
+    <string name="hint_username">Tên người dùng</string>
+    <string name="hint_confirm_password">Xác nhận mật khẩu</string>
+    <string name="btn_register">Đăng ký</string>
+    <string name="text_have_account">Đã có tài khoản?</string>
+    <string name="btn_go_to_login">Đăng nhập</string>
+
+    <string name="calculator_ac">AC</string>
+    <string name="calculator_del">Del</string>
+    <string name="calculator_ok">OK</string>
+    <string name="calculator_00">00</string>
+
+    <string name="dialog_note_title">Nhập ghi chú</string>
+    <string name="dialog_note_hint">Nhập nội dung ghi chú...</string>
+    <string name="dialog_note_btn_save">Lưu</string>
+    <string name="dialog_note_btn_cancel">Hủy</string>
+</resources>
+

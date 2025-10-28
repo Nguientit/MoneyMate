@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/cardBackgroundWhite">
+
+    <!-- Tiêu đề -->
+    <TextView
+        android:id="@+id/text_dialog_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginEnd="24dp"
+        android:text="@string/dialog_confirm_title"
+        android:textColor="@color/textPrimary"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- Thông báo (ví dụ: "AI đã bóc tách 3 giao dịch") -->
+    <TextView
+        android:id="@+id/text_dialog_message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="24dp"
+        android:textColor="@color/textSecondary"
+        android:textSize="16sp"
+        tools:text="FinanAI has parsed 3 transactions. Please check:" />
+
+    <!-- Danh sách các giao dịch đã bóc tách -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_view_confirm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:maxHeight="300dp"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        tools:itemCount="3"
+        tools:listitem="@layout/list_item_confirm" />
+
+    <!-- Nút Xác nhận Lưu -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/button_confirm_save"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_margin="24dp"
+        android:text="@string/dialog_confirm_btn"
+        android:textSize="16sp"
+        app:backgroundTint="@color/primaryOrange"
+        app:cornerRadius="8dp" />
+
+</LinearLayout>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/backgroundLightGray"
+    tools:context=".ui.auth.SetPinActivity">
+
+    <!-- Header / Title -->
+    <TextView
+        android:id="@+id/text_pin_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="64dp"
+        android:gravity="center"
+        android:text="Cài đặt Mã PIN (4 số)"
+        android:textColor="@color/textPrimary"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Hướng dẫn / Trạng thái -->
+    <TextView
+        android:id="@+id/text_pin_instruction"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="32dp"
+        android:gravity="center"
+        android:text="Vui lòng nhập mã PIN mới"
+        android:textColor="@color/textSecondary"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/text_pin_title" />
+
+    <!-- PIN Dots -->
+    <LinearLayout
+        android:id="@+id/pin_dots_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/text_pin_instruction">
+
+        <ImageView android:id="@+id/pin_dot_1" style="@style/PinDot" />
+
+        <ImageView
+            android:id="@+id/pin_dot_2"
+            style="@style/PinDot"
+            android:layout_marginStart="24dp" />
+
+        <ImageView
+            android:id="@+id/pin_dot_3"
+            style="@style/PinDot"
+            android:layout_marginStart="24dp" />
+
+        <ImageView
+            android:id="@+id/pin_dot_4"
+            style="@style/PinDot"
+            android:layout_marginStart="24dp" />
+    </LinearLayout>
+
+    <!-- Bàn phím số -->
+    <include
+        android:id="@+id/numpad_include"
+        layout="@layout/partial_numpad"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="32dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintDimensionRatio="1:1.2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/pin_dots_container" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_input"> <fragment
+    android:id="@+id/navigation_input"
+    android:name="vn.edu.fpt.moneymate.ui.input.InputFragment"
+    android:label="@string/title_input"
+    tools:layout="@layout/fragment_input" />
+
+    <fragment
+        android:id="@+id/navigation_calendar"
+        android:name="vn.edu.fpt.moneymate.ui.calendar.CalendarFragment"
+        android:label="@string/title_calendar"
+        tools:layout="@layout/fragment_calendar" />
+
+    <fragment
+        android:id="@+id/navigation_report"
+        android:name="vn.edu.fpt.moneymate.ui.report.ReportFragment"
+        android:label="@string/title_report"
+        tools:layout="@layout/fragment_report" />
+
+    <fragment
+        android:id="@+id/navigation_other"
+        android:name="vn.edu.fpt.moneymate.ui.other.OtherFragment"
+        android:label="@string/title_other"
+        tools:layout="@layout/fragment_other" >
+
+        <action
+            android:id="@+id/action_navigation_other_to_pinLockFragment"
+            app:destination="@id/navigation_pin_lock" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_pin_lock"
+        android:name="vn.edu.fpt.moneymate.ui.other.PinLockFragment"
+        android:label="@string/pin_lock_title"
+        tools:layout="@layout/fragment_pin_lock" />
+
+</navigation>

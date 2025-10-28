@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    android:layout_marginBottom="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Dòng 1: Loại & Sửa -->
+        <TextView
+            android:id="@+id/text_type_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:text="@string/label_type"
+            android:textColor="@color/textSecondary"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/text_type_value"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/text_type_label"
+            android:layout_marginStart="8dp"
+            android:textColor="@color/textPrimary"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            tools:text="Ăn uống" />
+
+        <TextView
+            android:id="@+id/text_edit_category"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:text="@string/label_edit"
+            android:textColor="@color/primaryOrange"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- Dòng 2: Mô tả -->
+        <TextView
+            android:id="@+id/text_description_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/text_type_label"
+            android:layout_marginTop="8dp"
+            android:text="@string/label_description"
+            android:textColor="@color/textSecondary"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/text_description_value"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/text_type_label"
+            android:layout_toEndOf="@id/text_description_label"
+            android:layout_marginTop="8dp"
+            android:layout_marginStart="8dp"
+            android:textColor="@color/textPrimary"
+            android:textSize="14sp"
+            tools:text="Ăn phở" />
+
+        <!-- Dòng 3: Số tiền -->
+        <TextView
+            android:id="@+id/text_amount_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/text_description_label"
+            android:layout_marginTop="8dp"
+            android:text="@string/label_amount"
+            android:textColor="@color/textSecondary"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/text_amount_value"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/text_description_label"
+            android:layout_toEndOf="@id/text_amount_label"
+            android:layout_marginTop="8dp"
+            android:layout_marginStart="8dp"
+            android:textColor="@color/accentRed"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            tools:text="-50.000đ" />
+
+    </RelativeLayout>
+</com.google.android.material.card.MaterialCardView>
+
